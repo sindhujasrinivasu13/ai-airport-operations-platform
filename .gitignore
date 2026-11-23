@@ -1,24 +1,48 @@
-# Logs
-logs
+# Dependencies
+node_modules/
+venv/
+.venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Build output
+dist/
+build/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Large datasets and backups
+aircraftDatabase.csv
+*.zip
+*.ops-backup
+*.ui-backup
 *.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
+node_modules/
+venv/
+.venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.db
+*.sqlite
+*.sqlite3
+*.zip
+*.log
+aircraftDatabase.csv
+dist/
 
-node_modules
-dist
-dist-ssr
-*.local
 
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
-.DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+/backend_structure.txt
+/package-lock.json
